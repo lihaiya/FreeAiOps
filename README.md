@@ -82,13 +82,13 @@ FreeAiOps 采用 **Apache License 2.0**，可自由用于商业和个人项目�
 
 # 期待你使用我们的其它开源项目：
 
-大模型呼叫中心系统：https://github.com/lihaiya/freeipcc
+## 大模型呼叫中心系统：https://github.com/lihaiya/freeipcc
 
-大模型人力资源系统：https://github.com/FreeAiHR/FreeAiHR
+## 大模型人力资源系统：https://github.com/FreeAiHR/FreeAiHR
 
-大模型智能运维系统：https://github.com/lihaiya/FreeAiOps
+## 大模型智能运维系统：https://github.com/lihaiya/FreeAiOps
 
-Redis集群双活架构工具：https://github.com/GouSanDian/Redis-Syncer-HA-Tool
+## Redis集群双活架构工具：https://github.com/GouSanDian/Redis-Syncer-HA-Tool
 
 
 
