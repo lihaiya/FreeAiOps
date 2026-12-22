@@ -1,3 +1,5 @@
+# 重要通知：由于主程在项目中，目前本代码暂停更新！
+
 # FreeAiOps - 智能运维 自动化运维
 智能运维、自动化运维、大模型运维、aiops、Zabbix、Prometheus、Grafana、Nagios、ELK Stack（Elasticsearch、Logstash、Kibana）、Graylog、Ansible、SaltStack、Puppet、Chef、Terraform、Docker、Kubernetes、OpenShift、Jenkins、MySQL、PostgreSQL、MariaDB、Redis、MongoDB、InfluxDB、Ceph、MinIO，RabbitMQ、Kafka、NATS、Apache Pulsar、Nginx、Apache HTTP Server、HAProxy、Traefik、Caddy、OpenStack、OpenLDAP、FreeRDP，🚀 **FreeAiOps** 是一个基于大模型的智能运维（AIOps）开源项目，旨在通过人工智能技术革新传统运维模式，实现自动化、智能化的运维管理，工具涵盖了IT运维中的监控、日志、自动化、容器化、安全、网络等多个领域，欢迎一起探讨，沉淀更多场景，促进运维to运营，为IT运维找到新出路!!!!!!!
 
